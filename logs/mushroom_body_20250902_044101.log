@@ -1,0 +1,16 @@
+2025-09-02 04:41:01,788 | [32mINFO[0m | mushroom_body | _log:79 | Logger initialized. Logs saved to: logs\mushroom_body_20250902_044101.log
+2025-09-02 04:41:01,921 | [32mINFO[0m | mushroom_body | _log:79 | System information
+2025-09-02 04:41:01,921 | [32mINFO[0m | mushroom_body | _log:79 | Starting AI Mushroom Body Video Generator training...
+2025-09-02 04:41:01,924 | [32mINFO[0m | mushroom_body | _log:79 | Configuration: 100 epochs, 10 frames per sequence
+2025-09-02 04:41:08,489 | [32mINFO[0m | mushroom_body | _log:79 | Initialized 2 agents with workspace capacity 1000
+2025-09-02 04:41:11,094 | [32mINFO[0m | mushroom_body | _log:79 | Visualization windows initialized
+2025-09-02 04:41:56,084 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 1.0% (Epoch 1/100)
+2025-09-02 04:41:56,086 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 1 (training)
+2025-09-02 04:42:38,622 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 2.0% (Epoch 2/100)
+2025-09-02 04:42:38,624 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 2 (training)
+2025-09-02 04:43:19,090 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 3.0% (Epoch 3/100)
+2025-09-02 04:43:19,092 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 3 (training)
+2025-09-02 04:44:09,250 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 4.0% (Epoch 4/100)
+2025-09-02 04:44:09,253 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 4 (training)
+2025-09-02 04:44:29,196 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 5.0% (Epoch 5/100)
+2025-09-02 04:44:29,198 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 5 (training)

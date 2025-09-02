@@ -1,0 +1,9 @@
+2025-09-02 10:26:06,674 | [32mINFO[0m | mushroom_body | _log:79 | Logger initialized. Logs saved to: logs\mushroom_body_20250902_102606.log
+2025-09-02 10:26:06,756 | [32mINFO[0m | mushroom_body | _log:79 | System information
+2025-09-02 10:26:06,757 | [32mINFO[0m | mushroom_body | _log:79 | Starting AI Mushroom Body Video Generator training...
+2025-09-02 10:26:06,759 | [32mINFO[0m | mushroom_body | _log:79 | Configuration: 1000 epochs, 10 frames per sequence
+2025-09-02 10:26:09,179 | [32mINFO[0m | mushroom_body | _log:79 | Initialized 2 agents with workspace capacity 1000
+2025-09-02 10:26:09,181 | [32mINFO[0m | mushroom_body | _log:79 | No checkpoints found, starting fresh training
+2025-09-02 10:26:10,141 | [32mINFO[0m | mushroom_body | _log:79 | Dual agent visualization window initialized
+2025-09-02 10:26:21,706 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 0.1% (Epoch 1/1000)
+2025-09-02 10:26:21,707 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 1 (training)

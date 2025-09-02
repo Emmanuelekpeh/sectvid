@@ -1,0 +1,7 @@
+{"timestamp": "2025-09-02T10:22:34.704272", "level": "INFO", "message": "Logger initialized. Logs saved to: logs\\mushroom_body_20250902_102234.log", "session_time": 0.0010027885437011719}
+{"timestamp": "2025-09-02T10:22:34.783831", "level": "INFO", "message": "System information", "session_time": 0.08056116104125977, "system_info": {"platform": "Windows-11-10.0.26100-SP0", "python_version": "3.12.9", "cpu_count": 12, "memory_total_gb": 15.33, "memory_available_gb": 1.94, "disk_usage_percent": 88.9, "cuda_available": false}}
+{"timestamp": "2025-09-02T10:22:34.785820", "level": "INFO", "message": "Starting AI Mushroom Body Video Generator training...", "session_time": 0.0825502872467041}
+{"timestamp": "2025-09-02T10:22:34.823462", "level": "INFO", "message": "Configuration: 1000 epochs, 10 frames per sequence", "session_time": 0.12019228935241699}
+{"timestamp": "2025-09-02T10:22:37.406406", "level": "INFO", "message": "Initialized 2 agents with workspace capacity 1000", "session_time": 2.703136682510376}
+{"timestamp": "2025-09-02T10:22:37.407425", "level": "INFO", "message": "No checkpoints found, starting fresh training", "session_time": 2.7041547298431396}
+{"timestamp": "2025-09-02T10:22:39.361128", "level": "INFO", "message": "Dual agent visualization window initialized", "session_time": 4.657858848571777}

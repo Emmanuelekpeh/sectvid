@@ -1,0 +1,35 @@
+2025-09-02 10:13:37,181 | [32mINFO[0m | mushroom_body | _log:79 | Logger initialized. Logs saved to: logs\mushroom_body_20250902_101337.log
+2025-09-02 10:13:37,296 | [32mINFO[0m | mushroom_body | _log:79 | System information
+2025-09-02 10:13:37,296 | [32mINFO[0m | mushroom_body | _log:79 | Starting AI Mushroom Body Video Generator training...
+2025-09-02 10:13:37,298 | [32mINFO[0m | mushroom_body | _log:79 | Configuration: 1000 epochs, 10 frames per sequence
+2025-09-02 10:13:40,083 | [32mINFO[0m | mushroom_body | _log:79 | Initialized 2 agents with workspace capacity 1000
+2025-09-02 10:13:40,085 | [32mINFO[0m | mushroom_body | _log:79 | Found latest checkpoint: checkpoints\checkpoint_epoch_980.pt
+2025-09-02 10:13:40,260 | [32mINFO[0m | mushroom_body | _log:79 | Resuming training from epoch 981
+2025-09-02 10:13:41,084 | [32mINFO[0m | mushroom_body | _log:79 | Dual agent visualization window initialized
+2025-09-02 10:13:52,559 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.2% (Epoch 982/1000)
+2025-09-02 10:13:52,561 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 982 (training)
+2025-09-02 10:14:02,894 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.3% (Epoch 983/1000)
+2025-09-02 10:14:02,894 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 983 (training)
+2025-09-02 10:14:13,037 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.4% (Epoch 984/1000)
+2025-09-02 10:14:13,037 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 984 (training)
+2025-09-02 10:14:23,149 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.5% (Epoch 985/1000)
+2025-09-02 10:14:23,164 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 985 (training)
+2025-09-02 10:14:33,617 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.6% (Epoch 986/1000)
+2025-09-02 10:14:33,617 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 986 (training)
+2025-09-02 10:14:44,173 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.7% (Epoch 987/1000)
+2025-09-02 10:14:44,173 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 987 (training)
+2025-09-02 10:14:54,467 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.8% (Epoch 988/1000)
+2025-09-02 10:14:54,470 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 988 (training)
+2025-09-02 10:15:05,046 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 98.9% (Epoch 989/1000)
+2025-09-02 10:15:05,047 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 989 (training)
+2025-09-02 10:15:15,814 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 99.0% (Epoch 990/1000)
+2025-09-02 10:15:15,816 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 990 (training)
+2025-09-02 10:15:26,772 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 99.1% (Epoch 991/1000)
+2025-09-02 10:15:26,772 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 991 (training)
+2025-09-02 10:15:26,772 | [32mINFO[0m | mushroom_body | _log:79 | Detailed stats - Best Loss: 0.0016
+2025-09-02 10:15:26,772 | [32mINFO[0m | mushroom_body | _log:79 | Weight Stats - KC: mean=-0.002, std=0.119
+2025-09-02 10:15:26,772 | [32mINFO[0m | mushroom_body | _log:79 | Weight Stats - MBON: mean=-0.004, std=0.086
+2025-09-02 10:15:37,476 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 99.2% (Epoch 992/1000)
+2025-09-02 10:15:37,476 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 992 (training)
+2025-09-02 10:15:45,448 | [32mINFO[0m | mushroom_body | _log:79 | Training progress: 99.3% (Epoch 993/1000)
+2025-09-02 10:15:45,450 | [32mINFO[0m | mushroom_body | _log:79 | Metrics - Epoch 993 (training)
